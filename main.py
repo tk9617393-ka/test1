@@ -5,6 +5,7 @@ from analyzer import DataAnalyzer             # 從 analyzer.py 叫出分析畫�
 
 def main():                                     # 定義主流程函式
     print("=== 大數據倉儲期末專題系統啟動 ===")
+    print("【測試】我現在在 test-branch 分支上！")
 
     # 第一步：抓資料
     fetcher = DataFetcher()                     # 實體化工具箱 (把採買員叫上班)
